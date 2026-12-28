@@ -1,0 +1,18 @@
+name: Feature Request
+description: Propose a new parser, detector, connector, or forensic workflow improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Use Case
+      description: What investigative or defensive problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Outline the expected behavior, inputs/outputs, and any test fixtures needed.
+    validations:
+      required: true
